@@ -1,2 +1,2 @@
-# Npl-course-guna
+# Nlp-course-guna
 Friday-afternoon-session-2tasts
